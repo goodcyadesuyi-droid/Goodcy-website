@@ -1,5 +1,5 @@
-const CACHE_NAME = "mamba-fx-shell-v1";
-const APP_SHELL = ["/", "/icon.svg"];
+const CACHE_NAME = "mamba-fx-shell-v2";
+const APP_SHELL = ["/", "/icon.svg", "/mamba-fx-academy-logo.webp"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_SHELL)));
@@ -40,7 +40,10 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  if (request.destination === "image" && url.pathname === "/icon.svg") {
+  if (
+    request.destination === "image" &&
+    (url.pathname === "/icon.svg" || url.pathname === "/mamba-fx-academy-logo.webp")
+  ) {
     event.respondWith(caches.match(request).then((cached) => cached || fetch(request)));
   }
 });
