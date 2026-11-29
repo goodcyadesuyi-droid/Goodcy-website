@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   robots: { index: true, follow: true },
   manifest: "/manifest.webmanifest",
-  themeColor: "#07101c",
+  themeColor: "#04140b",
   appleWebApp: { capable: true, statusBarStyle: "black-translucent", title: "Mamba FX" },
   icons: { icon: "/mamba-fx-academy-logo.webp", apple: "/mamba-fx-academy-logo.webp" },
 };
