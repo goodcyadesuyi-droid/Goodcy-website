@@ -17,6 +17,7 @@ export default function Home() {
         <nav className="public-nav" aria-label="Main navigation">
           <a href="#about">About</a>
           <a href="#learning">Learning</a>
+          <a href="/terminal">Trading Terminal</a>
           <a href="/trading-os">AI Trading OS</a>
           <a href="#leadership">Leadership</a>
           <a href="#contact">Contact</a>
@@ -62,7 +63,9 @@ export default function Home() {
           <h2>Knowledge before<br /><em>every trade.</em></h2>
           <div>
             <p>Mamba FX Academy is a Nigeria-based online forex education brand founded by Adesuyi Goodness and Adesuyi Mercy. We are building a learning environment focused on understanding the foreign-exchange market, responsible trading habits and continuous learning.</p>
-            <p>Our approach puts education, realistic expectations and risk awareness at the centre of the learning journey.</p>
+            <p>Our approach puts education, realistic expectations and risk awareness at the centre of the learning journey. Mamba FX Academy is designed to be more than an information hub: members can open the integrated Trading Terminal to study charts, choose instruments, practise BUY and SELL decisions, manage demo positions and connect an eligible broker demo account when available.</p>
+            <p>The terminal currently supports demo practice only. Market prices and chart candles are illustrative, and demo tickets do not submit real broker orders. Live execution will only be enabled after secure broker integration, account verification and risk controls are tested.</p>
+            <p><a href="/terminal" style={{color:"#72f29b",fontWeight:800}}>Open the Mamba FX Trading Terminal →</a></p>
           </div>
         </div>
       </section>
