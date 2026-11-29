@@ -1,3 +1,5 @@
+import { InstallAppButton } from "./components/service-worker-register";
+
 const programmes = [
   { number: "01", title: "Forex foundations", description: "Understand currency pairs, pips, spreads, sessions and how the foreign-exchange market works." },
   { number: "02", title: "Market analysis", description: "Learn the basics of chart reading, technical analysis and the economic events that move markets." },
@@ -19,7 +21,7 @@ export default function Home() {
           <a href="#leadership">Leadership</a>
           <a href="#contact">Contact</a>
         </nav>
-        <a className="public-login" href="/sign-in">Student sign in</a>
+        <div className="public-header-actions"><InstallAppButton /><a className="public-login" href="/sign-in">Student sign in</a></div>
       </header>
 
       <section className="public-hero" id="top">
