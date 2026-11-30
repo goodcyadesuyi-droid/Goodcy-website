@@ -96,3 +96,6 @@
   .mfx-terminal{background:radial-gradient(ellipse at 50% -5%,#102e59 0%,#081526 48%,#050b14 100%)}
   .mfx-market-tabs button{background:#0b1a2c;border-color:#294768}
 }
+
+.mfx-gfx-mark{display:inline-grid;place-items:center;flex:none;width:52px;height:52px;border-radius:50%;border:1px solid #65a9ff;background:linear-gradient(145deg,#173f70,#071426);color:#a8d5ff;font-size:16px;font-weight:900;letter-spacing:-.08em;box-shadow:0 0 18px #2d8de655}
+@media(max-width:720px){.mfx-gfx-mark{width:44px;height:44px}}
