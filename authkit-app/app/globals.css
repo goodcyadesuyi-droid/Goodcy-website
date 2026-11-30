@@ -314,3 +314,11 @@
 .pwa-install-help p{font-size:12px;line-height:1.6;color:#c4d4c8;margin:8px 0 12px}
 .pwa-install-help button{border:0;background:#d9b45f;color:#11170f;padding:8px 14px;border-radius:4px;font-weight:800}
 @media(max-width:600px){.public-header-actions{margin-left:auto;gap:7px}.pwa-install-button{min-height:38px;padding:0 10px;font-size:11px}.pwa-install-help{right:-2px}}
+
+
+/* Goodcy FX Trade rebrand marks */
+.mfx-gfx-mark,.goodcy-wordmark-mark{display:inline-grid;place-items:center;flex:none;width:48px;height:48px;border-radius:14px;border:1px solid #5aa8f4;background:linear-gradient(145deg,#173f70,#071426);color:#a8d5ff;font-size:15px;font-weight:900;letter-spacing:-.08em;box-shadow:0 0 20px #2d8de633}
+.goodcy-wordmark-mark{width:44px;height:44px;border-radius:12px}
+.mfx-home-brand .mfx-gfx-mark{width:50px;height:50px;border-radius:50%}
+.public-wordmark{gap:10px}
+.public-wordmark span:not(.goodcy-wordmark-mark){color:#eaf4ff}
