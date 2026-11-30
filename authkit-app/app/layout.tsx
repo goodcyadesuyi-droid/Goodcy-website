@@ -6,23 +6,23 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://mambafxacademy.com"),
   title: {
-    default: "Mamba FX Academy | Forex Education",
-    template: "%s | Mamba FX Academy",
+    default: "Goodcy FX Trade | Professional Trading",
+    template: "%s | Goodcy FX Trade",
   },
-  description: "Mamba FX Academy is a Nigeria-based online forex education brand founded by Adesuyi Goodness and Adesuyi Mercy. Learn forex fundamentals, market analysis, trading psychology and risk awareness.",
-  applicationName: "Mamba FX Academy",
+  description: "Goodcy FX Trade is a multi-asset trading workspace for market analysis, demo trading, portfolio monitoring and trading education.",
+  applicationName: "Goodcy FX Trade",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     url: "https://mambafxacademy.com",
-    siteName: "Mamba FX Academy",
-    title: "Mamba FX Academy | Learn the Market. Build Your Discipline.",
-    description: "Online forex education from Nigeria. Learn market fundamentals, analysis concepts and responsible trading practices.",
+    siteName: "Goodcy FX Trade",
+    title: "Goodcy FX Trade | Professional Multi-Asset Trading",
+    description: "A professional trading workspace for market analysis, demo trading and portfolio tools.",
   },
   robots: { index: true, follow: true },
   manifest: "/manifest.webmanifest",
   themeColor: "#04140b",
-  appleWebApp: { capable: true, statusBarStyle: "black-translucent", title: "Mamba FX" },
+  appleWebApp: { capable: true, statusBarStyle: "black-translucent", title: "Goodcy FX" },
   icons: { icon: "/mamba-fx-academy-logo.webp", apple: "/mamba-fx-academy-logo.webp" },
 };
 
