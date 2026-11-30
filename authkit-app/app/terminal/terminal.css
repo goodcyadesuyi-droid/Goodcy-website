@@ -45,3 +45,57 @@
 .mfx-submit{background:linear-gradient(120deg,#9affb1,#14d65a);color:#04190b;font-size:12px;box-shadow:0 5px 18px #25e86a30}
 .mfx-provider-list span{background:#07180d;border-color:#2e6540;color:#d7eddd}.mfx-status{border-color:#286b3d;background:#07170c;color:#b9e5c4}.mfx-footer{color:#83a18c}
 @media(max-width:720px){.mfx-terminal{padding:8px 10px 28px}.mfx-topbar{gap:10px}.mfx-brand-logo{width:44px;height:44px}.mfx-toplinks{gap:13px}.mfx-toplinks a{font-size:10px}.mfx-heading{padding:18px 0}.mfx-market-tabs button{min-width:0;flex:1;padding:10px 8px;font-size:10px}.mfx-chart{height:260px}.mfx-terminal-shortcuts a{font-size:9px;padding:7px 10px}}
+
+
+/* GOODCY FX TRADE — Webull-inspired professional blue trading skin */
+.mfx-terminal{
+  color:#e8f0fb;
+  background:radial-gradient(ellipse at 50% -12%,#102e59 0%,#081526 44%,#050b14 100%);
+}
+.mfx-topbar{border-color:#203b5c}
+.mfx-brand b,.mfx-kicker{color:#65a9ff}
+.mfx-toplinks a{color:#c5d6ed}
+.mfx-mode{color:#8fc1ff;border-color:#315d91;background:#0b1d33}
+.mfx-mode i,.mfx-provider-list i{background:#38bdf8;box-shadow:0 0 10px #38bdf8}
+.mfx-heading h1{color:#f2f7ff}
+.mfx-heading p{color:#a9bbd2}
+.mfx-account-card,.mfx-panel,.mfx-provider-panel{
+  background:linear-gradient(145deg,rgba(17,39,67,.98),rgba(8,19,34,.98));
+  border:1px solid rgba(91,151,218,.28);
+  box-shadow:inset 0 1px rgba(255,255,255,.06),0 14px 35px #0007;
+}
+.mfx-account-card strong{color:#8fc1ff}
+.mfx-safety{border-color:#315d91;background:linear-gradient(110deg,#102b4b,#0b1c31);color:#c3d8f1}
+.mfx-safety b{color:#91c4ff}
+.mfx-terminal-shortcuts a{color:#c8dcf5;border-color:#31547d;background:#0b1c30}
+.mfx-product-switch button,.mfx-tabs button,.mfx-chart-tools button,.mfx-chart-selects select,.mfx-categories button{
+  background:#0b1a2c;border-color:#294768;color:#c6d7ec
+}
+.mfx-product-switch button.selected{background:linear-gradient(120deg,#7fc0ff,#2477d5);border-color:#65adf8;color:#06172b;box-shadow:0 0 16px #2386ed40}
+.mfx-market.active{background:#102b49}
+.mfx-market-select small,.mfx-watch-note{color:#8fa8c5}
+.mfx-star{color:#83bdff}
+.mfx-chart{border-color:#294b70;background-color:#071526;background-image:linear-gradient(#183451 1px,transparent 1px),linear-gradient(90deg,#183451 1px,transparent 1px)}
+.mfx-chart-grid,.mfx-chart-times{color:#8fa8c5}
+.mfx-chart-top strong,.mfx-chart-top .up,.mfx-trade-row .up{color:#27c995}
+.mfx-chart-tools label{color:#a8bfd9}
+.mfx-chart-tools select,.mfx-ticket input,.mfx-ticket select{background:#071526;border-color:#315477;color:#e8f2ff}
+.mfx-tabs button.active{background:#12365a;border-color:#438fd8;color:#9dccff}
+.mfx-side-buttons .buy.active{background:linear-gradient(120deg,#087fba,#075b99);border-color:#35a8ec;color:#fff;box-shadow:0 0 15px #168bd744}
+.mfx-side-buttons .sell.active{background:linear-gradient(120deg,#c44757,#8e263b);border-color:#ee7583;color:#fff;box-shadow:0 0 15px #d83b5844}
+.mfx-submit{background:linear-gradient(120deg,#83c4ff,#2780d9);color:#06182c;box-shadow:0 6px 18px #167bd633}
+.mfx-provider-list span{background:#091a2d;border-color:#294b70;color:#d6e5f7}
+.mfx-provider-list small{color:#f0c978}
+.mfx-status{border-color:#294b70;background:#091a2d;color:#c4d8ef}
+.mfx-footer{color:#8fa8c5}
+.mfx-trade-row{border-color:#203a58;color:#c9d9ec}
+.mfx-trade-row button{border-color:#3d6b9d;background:#102a46;color:#a8d0ff}
+.mfx-options-notice{border-color:#6d5b37;background:#211d15}
+.mfx-empty{color:#8fa8c5}
+@media(max-width:720px){
+  .mfx-terminal{background:radial-gradient(ellipse at 50% -5%,#102e59 0%,#081526 48%,#050b14 100%)}
+  .mfx-market-tabs button{background:#0b1a2c;border-color:#294768}
+}
+
+.mfx-gfx-mark{display:inline-grid;place-items:center;flex:none;width:52px;height:52px;border-radius:50%;border:1px solid #65a9ff;background:linear-gradient(145deg,#173f70,#071426);color:#a8d5ff;font-size:16px;font-weight:900;letter-spacing:-.08em;box-shadow:0 0 18px #2d8de655}
+@media(max-width:720px){.mfx-gfx-mark{width:44px;height:44px}}
