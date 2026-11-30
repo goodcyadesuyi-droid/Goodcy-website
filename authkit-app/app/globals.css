@@ -322,3 +322,17 @@
 .mfx-home-brand .mfx-gfx-mark{width:50px;height:50px;border-radius:50%}
 .public-wordmark{gap:10px}
 .public-wordmark span:not(.goodcy-wordmark-mark){color:#eaf4ff}
+
+/* Goodcy FX blue mobile member workspace */
+.mfx-home{background:radial-gradient(ellipse at 50% -10%,#102e59 0%,#081526 48%,#050b14 100%)!important;color:#edf5ff!important}
+.mfx-home-header,.mfx-member-strip,.mfx-market-overview,.mfx-ai-strip,.mfx-home-profile,.mfx-home-tool,.mfx-extra-grid>a{background:linear-gradient(145deg,#112945,#09182a)!important;border-color:#294b70!important}
+.mfx-home-brand b,.mfx-home-brand strong,.mfx-home-section-title h2,.mfx-banner-copy h1,.mfx-ai-strip b,.mfx-extra-grid b{color:#edf5ff!important}
+.mfx-home-brand strong,.mfx-home-section-title small,.mfx-banner-copy small{color:#8fc1ff!important}
+.mfx-snake-banner{background:linear-gradient(115deg,#0d3156,#071426)!important;border-color:#315d91!important}
+.mfx-banner-copy em{color:#8fc1ff!important}
+.mfx-home-tool-copy small,.mfx-extra-grid small,.mfx-market-overview p,.mfx-home-footer{color:#9ab0ca!important}
+.mfx-home-bottom{background:rgba(5,15,27,.96)!important;border-color:#294b70!important}
+.mfx-home-bottom a.selected{color:#8fc1ff!important}
+.mfx-home-bottom .create{background:linear-gradient(135deg,#83c4ff,#2780d9)!important;color:#06182c!important}
+.mfx-market-overview-head,.mfx-market-overview-grid a{border-color:#294b70!important}
+.mfx-market-overview-grid em{color:#27c995!important}
