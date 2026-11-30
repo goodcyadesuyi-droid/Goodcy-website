@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   },
   robots: { index: true, follow: true },
   manifest: "/manifest.webmanifest",
-  themeColor: "#04140b",
+  themeColor: "#071426",
   appleWebApp: { capable: true, statusBarStyle: "black-translucent", title: "Goodcy FX" },
-  icons: { icon: "/mamba-fx-academy-logo.webp", apple: "/mamba-fx-academy-logo.webp" },
+  icons: { icon: "/goodcy-fx-mark.svg", apple: "/goodcy-fx-mark.svg" },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
