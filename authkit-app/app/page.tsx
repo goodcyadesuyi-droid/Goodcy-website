@@ -11,7 +11,7 @@ export default function Home() {
     <main className="public-site">
       <header className="public-header">
         <a className="public-wordmark" href="#top" aria-label="Goodcy FX Trade home">
-          <img src="/mamba-fx-platform-logo.webp" alt="Goodcy FX Trade logo" />
+          <span className="goodcy-wordmark-mark">GFX</span>
           <span>GOODCY FX <b>TRADE</b></span>
         </a>
         <nav className="public-nav" aria-label="Main navigation">
@@ -62,8 +62,8 @@ export default function Home() {
         <div className="public-about-grid">
           <h2>Knowledge before<br /><em>every trade.</em></h2>
           <div>
-            <p>Goodcy FX Trade is a Nigeria-based online forex education brand founded by Adesuyi Goodness and Adesuyi Mercy. We are building a learning environment focused on understanding the foreign-exchange market, responsible trading habits and continuous learning.</p>
-            <p>Our approach puts education, realistic expectations and risk awareness at the centre of the learning journey. Goodcy FX Trade is designed to be more than an information hub: members can open the integrated Trading Terminal to study charts, choose instruments, practise BUY and SELL decisions, manage demo positions and connect an eligible broker demo account when available.</p>
+            <p>Goodcy FX Trade is a professional multi-asset trading workspace focused on market analysis, charting, watchlists, demo practice and disciplined trading.</p>
+            <p>Explore a unified trading workspace with market watchlists, technical chart tools, demo order tickets, portfolio monitoring and broker-demo connectivity.</p>
             <p>The terminal currently supports demo practice only. Market prices and chart candles are illustrative, and demo tickets do not submit real broker orders. Live execution will only be enabled after secure broker integration, account verification and risk controls are tested.</p>
             <p><a href="/terminal" style={{color:"#72f29b",fontWeight:800}}>Open the Goodcy FX Trading Terminal →</a></p>
           </div>
