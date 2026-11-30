@@ -1,5 +1,7 @@
 name: Verify Goodcy FX Trade
 on:
+  push:
+    branches: [goodcy-fx-trading-refresh]
   pull_request:
     branches: [authkit-vercel-setup]
     paths:
@@ -26,9 +28,9 @@ jobs:
       - name: Production build
         run: npm run build
         env:
-          WORKOS_CLIENT_ID: ${{ secrets.WORKOS_CLIENT_ID }}
-          WORKOS_API_KEY: ${{ secrets.WORKOS_API_KEY }}
-          WORKOS_REDIRECT_URI: ${{ secrets.WORKOS_REDIRECT_URI }}
+          WORKOS_CLIENT_ID: ${{ secrets.WORKOS_CLIENT_ID || 'client_000000000000000000000000' }}
+          WORKOS_API_KEY: ${{ secrets.WORKOS_API_KEY || 'sk_test_build_placeholder' }}
+          WORKOS_REDIRECT_URI: ${{ secrets.WORKOS_REDIRECT_URI || 'https://example.com/callback' }}
           NEXT_PUBLIC_APP_URL: https://example.com
           APP_BASE_URL: https://example.com
           SUPABASE_URL: https://example.supabase.co
